@@ -63,10 +63,10 @@ Each repo has its own `CONTRIBUTING.md`. Common rules:
 ## About Mediacast
 
 Mediacast Network Solutions is a venue and AV-network specialist. Our
-production deployments include the Major League Baseball stadium at Yankee
-Stadium, NFL stadiums, corporate campuses, and entertainment venues. The
-OSS components on this page are battle-tested in those environments before
-they get extracted and published.
+production deployments include customers across a variety of major league
+sports (such as Yankee Stadium), corporate campuses, and entertainment
+venues. The OSS components on this page are battle-tested in those
+environments before they get extracted and published.
 
 If you're a network operator running multi-vendor switching at scale and
 some of this looks useful, get in touch — we'd love to hear what's
